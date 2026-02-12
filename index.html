@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bomb Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>💣 Bomb Finder</h1>
+    <p class="info">Find safe tiles. Avoid bombs.</p>
+
+    <!-- controller -->
+    <input type="checkbox" id="gameover">
+
+    <div class="board">
+
+        <!-- SAFE -->
+        <label class="tile safe">
+            <input type="checkbox">
+            <div class="card"></div>
+        </label>
+
+        <!-- BOMB -->
+        <label for="gameover" class="tile">
+            <div class="card bomb"></div>
+        </label>
+
+        <!-- SAFE -->
+        <label class="tile safe">
+            <input type="checkbox">
+            <div class="card"></div>
+        </label>
+
+        <label class="tile safe">
+            <input type="checkbox">
+            <div class="card"></div>
+        </label>
+
+        <label class="tile safe">
+            <input type="checkbox">
+            <div class="card"></div>
+        </label>
+
+        <!-- BOMB -->
+        <label for="gameover" class="tile">
+            <div class="card bomb"></div>
+        </label>
+
+        <label class="tile safe">
+            <input type="checkbox">
+            <div class="card"></div>
+        </label>
+
+        <label class="tile safe">
+            <input type="checkbox">
+            <div class="card"></div>
+        </label>
+
+        <!-- BOMB -->
+        <label for="gameover" class="tile">
+            <div class="card bomb"></div>
+        </label>
+
+    </div>
+
+    <!-- GAME OVER -->
+    <div class="overlay">
+        <div class="popup">
+            <h2>💥 Game Over</h2>
+            <a href="">Restart</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
